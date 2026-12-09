@@ -146,5 +146,3 @@ Mensual:
 
 - Facturas de litros comprados contra las entradas del inventario
 - Facturas de litros vendidos contra las salidas del inventario
-
-## RECESO DE 11:05 a 11:25
